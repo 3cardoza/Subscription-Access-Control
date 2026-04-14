@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Subscription Access Control</title>
+    <link rel="stylesheet" href="css/index.css">
+</head>
+<body>                             
+    <form>
+        <h1>Subscription Access</h1>
+
+        <label for="isPaid">Has the user paid?</label>
+        <select name="paid" id="isPaid">
+            <option value="">Select option</option>
+            <option value="true">True</option>
+            <option value="false">False</option>
+        </select>
+
+        <label for="plan">Plan</label>
+        <select name="plan" id="plan">
+            <option value="">Select plan</option>
+            <option value="basic">Basic</option>
+            <option value="premium">Premium</option>
+        </select>
+
+
+        <button type="button" onclick="accessLevel()">Calculate</button>
+
+        <p id="accessLevel"></p>
+    </form>
+    
+    <script src="js/logic.js"></script>
+</body>
+</html>
